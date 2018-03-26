@@ -6,6 +6,7 @@ http://gbxml.org/schema_doc/6.01/GreenBuildingXML_Ver6.01.html#Link35
 We are supporting so far:
 * Campus
 * Building
+* BuildingStorey
 * Space
 * Surface
 
