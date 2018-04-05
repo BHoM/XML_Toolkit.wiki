@@ -9,6 +9,7 @@ We are supporting so far:
 * Building
 * BuildingStorey
 * Space
+* * ShellGeometry
 * Surface
 * Opening
 * DocumentHistory
