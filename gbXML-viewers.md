@@ -1,0 +1,1 @@
+Click here to view a web-based gbXML viewer where you can upload your gbXML file and view, pan, and rotate the model. 
