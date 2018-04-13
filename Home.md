@@ -7,3 +7,4 @@ gbXML (green building XML schema) is an industry supported schema for sharing bu
 ## Getting started with gbXML and BHoM
 
 ## gbXML Viewers
+Click [here](http://www.ladybug.tools/spider/gbxml-viewer/r12/gv-app/gv-app.html) to view a web-based gbXML viewer where you can upload your gbXML file and view, pan, and rotate the model.
