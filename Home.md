@@ -6,7 +6,15 @@ gbXML (green building XML schema) is an industry supported schema for sharing bu
 
 ## Getting started with gbXML and BHoM
 ### [How to load XML_Toolkit?](https://github.com/BuroHappoldEngineering/XML_Toolkit/wiki/02.-Getting-started)
+### [Which components do I need?](https://github.com/BuroHappoldEngineering/XML_Toolkit/wiki/02.-Getting-started)
 ### [How to generate gbXML from BHoM?](https://github.com/BuroHappoldEngineering/XML_Toolkit/wiki/02.-Getting-started)
+1. Pull information from Revit. Create the components from step 1 in the GIF and connect them to each other.
+2. Modify your BHoM Objects in any user interface (Grasshopper or Dynamo). You have to explode your objects and connect them like they are connected in step 2 in the GIF in order to display your geometry.
+3. Push your final result by connecting your objects (building or spaces) to the push component. Enter file name and filepath. When the script has run you will find the gbXML file in the folder you specified.
+
+
+![bhom_gbxml_script](https://user-images.githubusercontent.com/31207156/39011368-224e559e-4409-11e8-933b-19560a5d18a1.gif)
+
 
 
 
