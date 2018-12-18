@@ -5,7 +5,11 @@
 
 
 ## What is gbXML?
-gbXML (green building XML schema) is an industry supported schema for sharing building information between disparate building design software tools. It is a type of XML file that has over 500 types of elements and attributes that allow you to describe all aspects of a building.
+gbXML (green building XML schema) is an industry supported schema for sharing building information between broad range of building design software tools. It is a type of XML file that has over 500 types of elements and attributes that allow you to describe all aspects of a building. gbXML eliminates the need to re-enter the same building data and information over and over again into multiple building analysis tools.
+
+XML_Toolkit helps you to generate cleaner and better quality of gbXML files.
+
+Please find out more about schema XML_Toolkit http://www.gbxml.org/
 
 ## Getting started with gbXML and BHoM
 ### [How to load XML_Toolkit?](https://github.com/BuroHappoldEngineering/XML_Toolkit/wiki/02.-Getting-started)
