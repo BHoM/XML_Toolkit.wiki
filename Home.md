@@ -1,4 +1,7 @@
-Welcome to the XML_Toolkit wiki!
+<img src="https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/XML_Toolkit/XML_Toolkit_01.png?token=AY52hkjdBCzVZ2mKV9KlejdAkoORD2pmks5cIrYCwA%3D%3D" height= 150>
+
+
+# Welcome to the XML_Toolkit wiki!
 
 
 ## What is gbXML?
