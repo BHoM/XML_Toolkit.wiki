@@ -8,7 +8,7 @@
 - [BHoM_UI](https://github.com/BHoM/BHoM_UI)
 - [BHoM_Adapter](https://github.com/BHoM/BHoM_Adapter)
 - [Socket_Toolkit](https://github.com/BHoM/Socket_Toolkit)
-- [Tas EDSL 9.4.3 or higher](https://www.edsl.net/)
+- [TAS EDSL 9.4.3 or higher](https://www.edsl.net/)
 
 ### For more on gbXML see below:
 
