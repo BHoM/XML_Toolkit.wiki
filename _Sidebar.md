@@ -1,14 +1,14 @@
 # Overview
 [Home](Home)
 
-[Getting Started](https://github.com/BuroHappoldEngineering/XML_Toolkit/wiki/Getting-Started)
+[Getting Started](Getting-Started)
 
 # XML Toolkit
-[gbXML Schema](https://github.com/BuroHappoldEngineering/XML_Toolkit/wiki/gbXML-Schema)
+[gbXML Schema](gbXML-Schema)
 
-[gbXML Viewers](https://github.com/BuroHappoldEngineering/XML_Toolkit/wiki/gbXML-viewers)
+[gbXML Viewers](gbXML-viewers)
 
-[Fundamental Algorithms](https://github.com/BuroHappoldEngineering/XML_Toolkit/wiki/Fundamental_Algorithms)
+[Fundamental Algorithms](Fundamental_Algorithms)
 
 # UI Specific
 [Tooltips](https://github.com/BHoM/XML_Toolkit/wiki/Tooltips)
