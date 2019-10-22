@@ -16,3 +16,4 @@ Enjoy :shamrock:
 
 ## gbXML Viewers Ladybug-Tools Spider Aragog 
 Click [here](http://www.ladybug.tools/spider/gbxml-viewer/r12/gv-app/gv-app.html) to view a web-based gbXML viewer where you can upload your gbXML file and view, pan, and rotate the model.
+Click [here](https://www.ladybug.tools/spider-gbxml-tools/spider-gbxml-viewer) to view latest Maevia and [UserGuide Video](https://www.youtube.com/watch?v=6S9-4qInodg)
