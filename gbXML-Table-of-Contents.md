@@ -1,6 +1,6 @@
 [Introduction](gbXML)
 
-[Getting Started](Getting-Started)
+[Getting Started](gbXML Getting Started)
 
 [gbXML Schema](gbXML-Schema)
 
