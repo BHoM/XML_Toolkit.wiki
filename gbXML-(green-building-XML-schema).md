@@ -1,0 +1,9 @@
+<img src="https://raw.githubusercontent.com/BHoM/documentation/master/wiki/images/XML_Toolkit/XML_Toolkit_01.png?token=AY52hkjdBCzVZ2mKV9KlejdAkoORD2pmks5cIrYCwA%3D%3D" height= 150>
+
+gbXML (green building XML schema) is an industry-supported schema for sharing building information between a broad range of building design software tools. It is a type of XML file that has over 500 types of elements and attributes that allow you to describe all aspects of a building. gbXML eliminates the need to re-enter the same building data and information over and over again into multiple building analysis tools. Please find out more about gbXML here: http://www.gbxml.org/.
+
+XML_Toolkit helps you to generate a cleaner and better quality of gbXML files.
+
+Here you can find all necessary information about gbXML and how it interacts with the BHoM via the XML_Toolkit.
+
+Enjoy :shamrock:
