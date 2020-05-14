@@ -1,6 +1,6 @@
 # Overview
 [Home](Home)
-#gbXML (green building XML schema)
+# gbXML (green building XML schema)
 [Getting Started](Getting-Started)
 
 # XML Toolkit
