@@ -2,9 +2,9 @@
 [Home](Home)
 # gbXML
 [gbXML](gbXML)
+
 [Getting Started](Getting-Started)
 
-## XML Toolkit
 [gbXML Schema](gbXML-Schema)
 
 [gbXML Viewers](gbXML-viewers)
