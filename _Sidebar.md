@@ -1,6 +1,7 @@
 # Overview
 [Home](Home)
 # gbXML
+[gbXML](gbXML)
 [Getting Started](Getting-Started)
 
 ## XML Toolkit
