@@ -1,7 +1,7 @@
 # KML Getting started
 The current BHoM KML implementation allows pushing meshes with a default style to a KML file.
 
-A simple demo file is available [here](https://burohappold.sharepoint.com/:u:/r/sites/BHoM/02_Current/12_Scripts/01_Test%20Scripts/XML_Toolkit/KML/kmlTest.gh?csf=1&web=1&e=AQSaQL) (TODO: make example publicly accessible)
+A simple demo file is available [here](https://github.com/BHoM/samples/blob/master/XML_Toolkit/KML/kmlTest.gh)
  
 # KML Document Structure
 The current implementation uses a simple hierarchy for the KML document.
