@@ -1,9 +1,10 @@
 Latest KML schema can be found [here](http://schemas.opengis.net/kml/).
-- [User friendly version](https://developers.google.com/kml/documentation/kmlreference)
-- [Good starting point for any one wanting to get involved](https://developers.google.com/kml/documentation/kml_tut) 
+More accessible documentation of the KML format:
+- [Google's KML Reference](https://developers.google.com/kml/documentation/kmlreference)
+- [Google's introductory KML tutorial](https://developers.google.com/kml/documentation/kml_tut) 
 
-We are currently supporting the pushing meshes to a KML file. Each mesh is located in a KML folderface is represented as a KML Polygon
-The framework is in place to extend to more of the features offered by the KML format.
+The current implementation allows pushing meshes with a default style to a KML file. 
+The framework is in place to extend to more of the features offered by the KML format. The main KML elements for structuring documents, geometry and styling are below.
 
 * Container
   * Document
@@ -18,8 +19,8 @@ The framework is in place to extend to more of the features offered by the KML f
   * Point
   * Polygon
 * Style
-    * ColourStyle
-    * LineStyle
-    * PolyStyle
-    * Style
+  * ColourStyle
+  * LineStyle
+  * PolyStyle
+  * Style
 
